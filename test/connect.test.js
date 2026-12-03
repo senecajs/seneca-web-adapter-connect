@@ -310,7 +310,7 @@ describe('connect', () => {
         reply(null, { res: 'ping!' })
       })
 
-      si.add('role:web,routes:*', function(msg, cb) {
+      si.add('role:web', function(msg, cb) {
         msg.routes.middleware = [
           (req, res, next) => {
             res.writeHead(200, { 'Content-Type': 'application/json' })
