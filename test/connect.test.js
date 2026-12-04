@@ -1,7 +1,7 @@
 'use strict'
 
 const { describe, it, beforeEach, afterEach } = require('node:test')
-const assert = require('node:assert')
+const assert = require('node:assert/strict')
 const Http = require('node:http')
 const Seneca = require('seneca')
 const Web = require('@seneca/web')

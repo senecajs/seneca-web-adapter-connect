@@ -77,15 +77,15 @@ The [Senecajs org][] encourages open participation. If you feel you can help in 
 
 ### Running tests
 
-Node.js 24 or later:
+Node.js 24 or later (`.nvmrc` selects 24):
 
 ```
 npm install
 npm test
 ```
 
-`npm test` runs ESLint, then the tests with `node:test` and a line
-coverage threshold of 80%.
+`npm test` runs ESLint, then the tests with `node:test` and
+`node:assert/strict`, and a line coverage threshold of 80%.
 ## Background
 
 Part of the [seneca-web](https://github.com/senecajs/seneca-web) adapter family.
