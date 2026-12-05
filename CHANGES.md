@@ -20,7 +20,7 @@ to 1.1.0 were published as `seneca-web-adapter-connect`.
   warning on Node.js 24 and later. `args.query` is unchanged, also for
   targets such as `//?a=1` that the WHATWG `URL` parser rejects.
 * Removed the unused `eraro` dependency; `lodash` `^4.17.21`.
-* Tests: `node:test` and `node:assert` with `fetch`, replacing lab 13,
+* Tests: `node:test` and `node:assert/strict` with `fetch`, replacing lab 13,
   code and request; servers on an ephemeral port; every Seneca instance
   closed; new tests for the query string, a request target that is not
   a valid URL path, a missing context and middleware errors. ESLint 10 with a flat `eslint.config.js` runs
@@ -32,6 +32,10 @@ to 1.1.0 were published as `seneca-web-adapter-connect`.
 * `package.json`: `repository.url` in the `git+https` form,
   `publishConfig.access` `public`, `CHANGES.md` in `files`;
   `package-lock.json` is no longer committed.
+* The tests use the strict assertion mode, `node:assert/strict`, instead
+  of the loose `node:assert`. The 12 tests are the same, with the same
+  expected values. The repository has an `.nvmrc` that selects Node.js
+  24.
 
 ## 1.1.0 2017-12-03
 
