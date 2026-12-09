@@ -3,14 +3,14 @@
  * @param  {object}   request  the request
  * @param  {Function} callback the callback
  */
-module.exports = function getBody (request, callback) {
+module.exports = function getBody(request, callback) {
   var body = ''
 
-  request.on('error', function (err) {
+  request.on('error', function(err) {
     callback(err)
   })
 
-  request.on('data', (chunk) => {
+  request.on('data', chunk => {
     body += chunk
   })
   request.on('end', () => {
